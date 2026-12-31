@@ -1,0 +1,29 @@
+{
+  "name": "virtual-lab-statika-teknik-sipil",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Virtual Lab Interaktif Praktikum Statika Teknik Sipil (14 Pertemuan Praktikum + 2 Evaluasi UTS & UAS)",
+  "scripts": {
+    "dev": "vite --port 5173",
+    "build": "tsc -b && vite build",
+    "start": "node server.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}
